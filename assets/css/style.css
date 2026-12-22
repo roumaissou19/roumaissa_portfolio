@@ -2,7 +2,7 @@
         /* Load local Flamante Cairo fonts */
         @font-face {
             font-family: 'Flamante Cairo';
-            src: url('./flamante_cairo/Flamante-Cairo.ttf') format('truetype');
+            src: url('../../flamante_cairo/Flamante-Cairo.ttf') format('truetype');
             font-weight: 400;
             font-style: normal;
             font-display: swap;
@@ -10,7 +10,7 @@
 
         @font-face {
             font-family: 'Flamante Cairo';
-            src: url('./flamante_cairo/Flamante-Cairo-Bold.ttf') format('truetype');
+            src: url('../../flamante_cairo/Flamante-Cairo-Bold.ttf') format('truetype');
             font-weight: 700;
             font-style: normal;
             font-display: swap;
